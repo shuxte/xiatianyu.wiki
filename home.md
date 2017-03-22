@@ -1,1 +1,1 @@
-[我的计划](https://github.com/shuxte/xiatianyu/wiki/我的计划)
+[我的计划](我的计划)
